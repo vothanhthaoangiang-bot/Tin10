@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { CheckCircle2, Info, X, XCircle } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import { AuthPage } from './components/AuthPage';
 import { ExamPage } from './components/ExamPage';
 import { HeaderNav } from './components/HeaderNav';
@@ -524,6 +525,7 @@ export default function App() {
           </a>
         </div>
       </footer>
+      <Analytics />
     </div>
   );
 }
